@@ -9,6 +9,17 @@ Learning Raspberry Pi Pico programming step by step.
 * [RP2040 Datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf)
 * [pico-bootrom](https://github.com/raspberrypi/pico-bootrom)
 
+## Documents
+* [Getting started with PicoSystem and C++](https://learn.pimoroni.com/article/getting-started-with-picosystem-and-c++)
+* [PicoSystem libraries and examples](https://github.com/pimoroni/picosystem)
+* [Program games on the Pimoroni PicoSystem](https://blog.smittytone.net/2021/11/29/program-games-on-the-pimoroni-picosystem/)  
+[Phantom Slayer for the Pimoroni PicoSystem](https://github.com/smittytone/pico-system-phantoms)
+* [Assembly Language on the Raspberry Pi Pico](https://smist08.wordpress.com/2021/04/16/assembly-language-on-the-raspberry-pi-pico/)
+* [Raspberry Pi pico 解析(bootrom)](http://jujurou.blog34.fc2.com/blog-entry-442.html)
+* [Programming the Raspberry Pi Pico](https://mjacobson.net/blog/2021-04-pi-pico.html)  
+I finally got my hands on a Raspberry Pi Pico, and I wrote an assembly program for it.
+
+
 ## Books
 * [RP2040 Assembly Language Programming: ARM Cortex-M0+ on the Raspberry Pi Pico](https://www.amazon.com/dp/B09KKL8VXQ/) | [Sample Code](https://github.com/Apress/RP2040-Assembly-Language-Programming)
 
