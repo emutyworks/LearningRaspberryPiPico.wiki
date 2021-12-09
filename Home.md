@@ -1,7 +1,7 @@
 Learning Raspberry Pi Pico programming step by step.
 
 ## Programming
-1. [[View Png image]]
+1. [[View png image]]
 
 ## Libraries
 ||Doxygen|Source code|
