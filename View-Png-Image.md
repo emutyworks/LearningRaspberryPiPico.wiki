@@ -20,10 +20,11 @@ A vibrant 1.14" IPS LCD screen for your Raspberry Pi Pico, with four useful butt
 5. cmake/make
 6. Copy the created "display.uf2" to Raspberry Pi Pico.
 
-* Result
+* Result  
+
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningRaspberryPiPico/view_png_image.jpg" width="320">  
 
-* Sample  
+* Image drawing sample  
 
 <a href="https://twitter.com/emutyworks/status/1468657232711942146"><img src="https://pbs.twimg.com/media/FGG3rw1VEAIFJwy?format=jpg&name=small" width="320"></a> 
 
