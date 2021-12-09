@@ -8,6 +8,10 @@ A vibrant 1.14" IPS LCD screen for your Raspberry Pi Pico, with four useful butt
 [png_conv.php](https://raw.githubusercontent.com/emutyworks/LearningRaspberryPiPico/main/ViewPngImage/png_conv.php) ([GitHub](https://github.com/emutyworks/LearningRaspberryPiPico/blob/main/ViewPngImage/png_conv.php))  
 [240x135.png](https://raw.githubusercontent.com/emutyworks/LearningRaspberryPiPico/main/ViewPngImage/demo.cpp) ([GitHub](https://github.com/emutyworks/LearningRaspberryPiPico/blob/main/ViewPngImage/240x135.png))  
 
+1. Read "240x135.png" with "png_conv.php" and export the data.
+2. Write the data created in "1." to "image_data.cpp"
+
+* Result
 
 
 
