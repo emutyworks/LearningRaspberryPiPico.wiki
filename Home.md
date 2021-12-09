@@ -1,4 +1,4 @@
-Learning Raspberry Pi Pico programming step by step.
+Learning Raspberry Pi Pico C++ programming step by step.
 
 ## Programming
 1. [[View Png Image]]
