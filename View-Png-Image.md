@@ -9,7 +9,12 @@ A vibrant 1.14" IPS LCD screen for your Raspberry Pi Pico, with four useful butt
 [240x135.png](https://raw.githubusercontent.com/emutyworks/LearningRaspberryPiPico/main/ViewPngImage/demo.cpp) ([GitHub](https://github.com/emutyworks/LearningRaspberryPiPico/blob/main/ViewPngImage/240x135.png))  
 
 1. Read "240x135.png" with "png_conv.php" and export the data.
-2. Write the data created in "1." to "image_data.cpp"
+2. Write the data created in "1." to "image_data.cpp".
+3. Get [pimoroni/pimoroni-pico](https://github.com/pimoroni/pimoroni-pico).
+4. Copy "demo.cpp" and "image_data.cpp" to "pimoroni-pico/examples/pico_display".
+
+
+
 
 * Result
 
