@@ -12,9 +12,8 @@ A vibrant 1.14" IPS LCD screen for your Raspberry Pi Pico, with four useful butt
 2. Write the data created in "1." to "image_data.cpp".
 3. Get [pimoroni/pimoroni-pico](https://github.com/pimoroni/pimoroni-pico).
 4. Copy "demo.cpp" and "image_data.cpp" to "pimoroni-pico/examples/pico_display".
-
-
-
+5. cmake/make
+6. Copy the created "display.uf2" to Raspberry Pi Pico.
 
 * Result
 
