@@ -1,23 +1,11 @@
 * [Pico Display Pack](https://shop.pimoroni.com/products/pico-display-pack)  
-A vibrant 1.14" IPS LCD screen for your Raspberry Pi Pico, with four useful buttons and a RGB LED!
+A vibrant 1.14" IPS LCD screen for your Raspberry Pi Pico, with four useful buttons and a RGB LED!  
+[ST7789VW Datasheet](https://cdn-learn.adafruit.com/assets/assets/000/082/882/original/ST7789VW_SPEC_V1.0.pdf)
 
 ## Libraries
 ||Doxygen|Source code|
 |---|---|---|
 |pimoroni-pico/libraries/pico_graphics|[Link](https://emutyworks.github.io/doxygen/pimoroni-pico/)|[Link](https://github.com/pimoroni/pimoroni-pico/tree/main/libraries/pico_graphics)|
-
-* [ST7789VW Datasheet](https://cdn-learn.adafruit.com/assets/assets/000/082/882/original/ST7789VW_SPEC_V1.0.pdf)
-```
--[pimoroni-pico\drivers\st7789\st7789.cpp]
-  void ST7789::update(bool dont_block) {
-    command(reg::RAMWR, width * height * sizeof(uint16_t), (const char*)frame_buffer);
-
--[ViewPngImage/demo.cpp]
-void pixel(int x, int y, uint16_t c) {
-  pico_display.frame_buffer[x + y * 240] = c;
-}
-```
-
 
 ## Programming
 * Download this file.  
@@ -43,3 +31,61 @@ https://github.com/emutyworks/LearningRaspberryPiPico/tree/main/ViewPngImage
 
 <a href="https://twitter.com/emutyworks/status/1468657232711942146"><img src="https://pbs.twimg.com/media/FGG3rw1VEAIFJwy?format=jpg&name=small" width="320"></a> 
 
+## Structure of color data
+```
+[libraries/pico_graphics/pico_graphics.hpp]
+    constexpr Pen create_pen(uint8_t r, uint8_t g, uint8_t b) {
+      uint16_t p = ((r & 0b11111000) << 8) |
+                  ((g & 0b11111100) << 3) |
+                  ((b & 0b11111000) >> 3);
+
+      return __builtin_bswap16(p);
+
+--------------------------------------------------------------
+- Bit order
+ggbbbbbrrrrrggg
+
+- Result of "__builtin_bswap16(p)"
+r=0,g=0,b=249(0b11111001)
+0b0001111100000000(7936)
+
+r=0,g=249(0b11111001),b=0
+0b1100000000000111(49159)
+r=0,g=233(0b11101001),b=0
+0b0100000000000111(16391)
+r=0,g=241(0b11110001),b=0
+0b1000000000000111(32775)
+r=0,g=113(0b01110001),b=0
+0b1000000000000011(32771)
+r=0,g=49 (0b00110001),b=0
+0b1000000000000001(32769)
+r=0,g=17 (0b00010001),b=0
+0b1000000000000000(32768)
+r=0,g=129(0b10000001),b=0
+0b0000000000000100(4)
+r=0,g=161(0b10100001),b=0
+0b0000000000000101(5)
+r=0,g=169(0b10101001),b=0
+0b0100000000000101(16389)
+r=0,g=177(0b10110001),b=0
+0b1000000000000101(32773)
+
+r=249(0b11111001),g=249,b=0
+0b0000000011111000(248)
+
+--------------------------------------------------------------
+- php sample code
+$r = 249;
+$g = 249;
+$b = 249;
+
+$r = ($r & 0b11111000);
+$b = ($b & 0b11111000) << 5;
+$g1 = ($g & 0b00011000) << 11;
+$g2 = ($g & 0b11100000) >> 5;
+$g = $g1 | $g2;
+
+$rgb = $r | $g | $b;
+echo "$rgb\n";
+printf("%b",$rgb);
+```
