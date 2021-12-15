@@ -2,6 +2,7 @@ Learning Raspberry Pi Pico C++ programming step by step.
 
 ## Programming
 1. [[View Png Image]]
+2. [[Image Overlay Test]]
 
 ## Libraries
 ||Doxygen|Source code|
