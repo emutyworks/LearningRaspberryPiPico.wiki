@@ -7,6 +7,11 @@ A vibrant 1.14" IPS LCD screen for your Raspberry Pi Pico, with four useful butt
 |---|---|---|
 |pimoroni-pico/libraries/pico_graphics|[Link](https://emutyworks.github.io/doxygen/pimoroni-pico/)|[Link](https://github.com/pimoroni/pimoroni-pico/tree/main/libraries/pico_graphics)|
 
+## Tools
+* [Converter to PNG](http://emutyworks.com/pico/conv_png.php)  
+Converter to create 16-bit color data from PNG images.  
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningRaspberryPiPico/tools_converter_to_png.png" width="">
+
 ## Programming
 * Download this file.  
 https://github.com/emutyworks/LearningRaspberryPiPico/tree/main/ViewPngImage  
