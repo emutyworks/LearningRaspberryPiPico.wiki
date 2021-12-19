@@ -23,3 +23,4 @@ https://github.com/emutyworks/LearningRaspberryPiPico/tree/main/ScrollTest
 6. Copy the created "display.uf2" to Raspberry Pi Pico.
 
 * Result 
+[![Learning Raspberry Pi Pico: Scroll Test](https://img.youtube.com/vi/PpkQdfuR0ts/0.jpg)](https://www.youtube.com/watch?v=PpkQdfuR0ts)
