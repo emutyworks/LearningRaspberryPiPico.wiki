@@ -31,7 +31,6 @@ Converter to create 16-bit color data from PNG images.
 * [Programming the Raspberry Pi Pico](https://mjacobson.net/blog/2021-04-pi-pico.html)  
 I finally got my hands on a Raspberry Pi Pico, and I wrote an assembly program for it.
 
-
 ## Books
 * [RP2040 Assembly Language Programming: ARM Cortex-M0+ on the Raspberry Pi Pico](https://www.amazon.com/dp/B09KKL8VXQ/) | [Sample Code](https://github.com/Apress/RP2040-Assembly-Language-Programming)
 
