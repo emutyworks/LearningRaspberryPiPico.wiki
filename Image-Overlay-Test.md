@@ -15,7 +15,7 @@ Converter to create 16-bit color data from PNG images.
 * Download this file.  
 https://github.com/emutyworks/LearningRaspberryPiPico/tree/main/ImageOverlayTest  
 
-1. Convert "bg_240x135.png","ball_32x32.png" to 16-bit color data with [conversion tool](http://emutyworks.com/pico/conv_png.php).
+1. Convert PNG images to 16-bit color data with [conversion tool](http://emutyworks.com/pico/conv_png.php).
 2. Write the data created in "1." to "image_data.cpp".
 3. Get [pimoroni/pimoroni-pico](https://github.com/pimoroni/pimoroni-pico).
 4. Copy "demo.cpp" and "image_data.cpp" to "pimoroni-pico/examples/pico_display".
