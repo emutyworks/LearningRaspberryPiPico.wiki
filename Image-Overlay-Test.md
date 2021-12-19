@@ -16,11 +16,6 @@ Converter to create 16-bit color data from PNG images.
 ## Programming
 * Download this file.  
 https://github.com/emutyworks/LearningRaspberryPiPico/tree/main/ImageOverlayTest  
-[demo.cpp](https://raw.githubusercontent.com/emutyworks/LearningRaspberryPiPico/main/ImageOverlayTest/demo.cpp)  
-[image_data.cpp](https://raw.githubusercontent.com/emutyworks/LearningRaspberryPiPico/main/ImageOverlayTest/image_data.cpp)  
-[ball_32x32.png](https://raw.githubusercontent.com/emutyworks/LearningRaspberryPiPico/main/ImageOverlayTest/ball_32x32.png)  
-[bg_240x135.png](https://raw.githubusercontent.com/emutyworks/LearningRaspberryPiPico/main/ImageOverlayTest/bg_240x135.png)  
-[display.uf2](https://raw.githubusercontent.com/emutyworks/LearningRaspberryPiPico/main/ImageOverlayTest/display.uf2)  
 
 1. Convert "bg_240x135.png","ball_32x32.png" to 16-bit color data with [conversion tool](http://emutyworks.com/pico/conv_png.php).
 2. Write the data created in "1." to "image_data.cpp".
