@@ -1,0 +1,28 @@
+* [Pico Display Pack](https://shop.pimoroni.com/products/pico-display-pack)  
+A vibrant 1.14" IPS LCD screen for your Raspberry Pi Pico, with four useful buttons and a RGB LED!  
+[ST7789VW Datasheet](https://cdn-learn.adafruit.com/assets/assets/000/082/882/original/ST7789VW_SPEC_V1.0.pdf)
+
+## Libraries
+||Doxygen|Source code|
+|---|---|---|
+|pimoroni-pico/libraries/pico_graphics|[Link](https://emutyworks.github.io/doxygen/pimoroni-pico/)|[Link](https://github.com/pimoroni/pimoroni-pico/tree/main/libraries/pico_graphics)|
+
+## Tools
+* [Converter to PNG](http://emutyworks.com/pico/conv_png.php)  
+Converter to create 16-bit color data from PNG images.
+
+## Programming
+* Download this file.  
+https://github.com/emutyworks/LearningRaspberryPiPico/tree/main/ScrollTest  
+
+1. Convert PNG images to 16-bit color data with [conversion tool](http://emutyworks.com/pico/conv_png.php).
+
+
+
+2. Write the data created in "1." to "image_data.cpp".
+3. Get [pimoroni/pimoroni-pico](https://github.com/pimoroni/pimoroni-pico).
+4. Copy "demo.cpp" and "image_data.cpp" to "pimoroni-pico/examples/pico_display".
+5. cmake/make
+6. Copy the created "display.uf2" to Raspberry Pi Pico.
+
+* Result 
