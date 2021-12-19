@@ -3,6 +3,7 @@ Learning Raspberry Pi Pico C++ programming step by step.
 ## Programming
 1. [[View Png Image]]
 2. [[Image Overlay Test]]
+3. [[Scroll Test]]
 
 ## Tools
 * [Converter to PNG](http://emutyworks.com/pico/conv_png.php)  
