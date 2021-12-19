@@ -9,9 +9,7 @@ A vibrant 1.14" IPS LCD screen for your Raspberry Pi Pico, with four useful butt
 
 ## Tools
 * [Converter to PNG](http://emutyworks.com/pico/conv_png.php)  
-Converter to create 16-bit color data from PNG images.  
-<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningRaspberryPiPico/tools_converter_to_png.png" width=""><br>
-*[Structure of color data](https://github.com/emutyworks/LearningRaspberryPiPico/wiki/View-Png-Image#structure-of-color-data)
+Converter to create 16-bit color data from PNG images.
 
 ## Programming
 * Download this file.  
