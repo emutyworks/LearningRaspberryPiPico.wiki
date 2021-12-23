@@ -31,8 +31,9 @@ https://github.com/emutyworks/LearningRaspberryPiPico/tree/main/ViewPngImage
 <a href="https://twitter.com/emutyworks/status/1468657232711942146"><img src="https://pbs.twimg.com/media/FGG3rw1VEAIFJwy?format=jpg&name=small" width="320"></a> 
 
 ## Structure of color data
+https://github.com/pimoroni/pimoroni-pico/blob/main/libraries/pico_graphics/pico_graphics.hpp
 ```
-[libraries/pico_graphics/pico_graphics.hpp]
+[pimoroni-pico/libraries/pico_graphics/pico_graphics.hpp]
     constexpr Pen create_pen(uint8_t r, uint8_t g, uint8_t b) {
       uint16_t p = ((r & 0b11111000) << 8) |
                   ((g & 0b11111100) << 3) |
